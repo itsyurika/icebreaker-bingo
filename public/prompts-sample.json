@@ -1,0 +1,53 @@
+{
+  "personal": [
+    "Has traveled to more than 3 countries",
+    "Can speak a second language fluently",
+    "Has run a marathon or completed an endurance event",
+    "Is an avid bird watcher or wildlife enthusiast",
+    "Can juggle or perform a magic trick",
+    "Enjoys gardening and has a green thumb",
+    "Has a pet other than a cat or dog",
+    "Can play a musical instrument",
+    "Has lived in more than 3 different cities",
+    "Is a certified scuba diver",
+    "Has written a blog or published article",
+    "Can cook their grandmother's secret recipe",
+    "Has completed a triathlon",
+    "Speaks more than two languages",
+    "Has been skydiving or bungee jumping"
+  ],
+  "random": [
+    "Has never broken a bone",
+    "Can solve a Rubik's cube",
+    "Has been on a reality TV show",
+    "Can do a handstand for more than 30 seconds",
+    "Has met a celebrity",
+    "Has never been on an airplane",
+    "Can name all 50 US states",
+    "Has been to a live taping of a TV show",
+    "Can whistle really loudly",
+    "Has never had a speeding ticket",
+    "Can tie a cherry stem with their tongue",
+    "Has been to more than 10 concerts",
+    "Can do a cartwheel",
+    "Has never owned a smartphone",
+    "Can recite the alphabet backwards"
+  ],
+  "company": [
+    "Has worked at Priceline for more than 2 years",
+    "Works in a different department than you",
+    "Has attended a company hackathon",
+    "Has presented at an all-hands meeting",
+    "Has worked from more than 3 different offices",
+    "Has been on the planning committee for a company event",
+    "Has mentored another employee",
+    "Has won a company award or recognition",
+    "Has been featured in company communications",
+    "Has organized a team-building activity",
+    "Has participated in a company volunteer event",
+    "Has given a tech talk or presentation",
+    "Has been with the company during a major product launch",
+    "Has worked on a cross-functional project",
+    "Has been part of an employee resource group"
+  ]
+}

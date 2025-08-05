@@ -1,0 +1,45 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Player {
+  id           Int           @id @default(autoincrement())
+  email        String        @unique
+  name         String?
+  cardLayout   Json          // Store the bingo card layout as JSON
+  createdAt    DateTime      @default(now()) @map("created_at")
+  lastActive   DateTime      @default(now()) @map("last_active")
+  completions  Completion[]
+
+  @@map("players")
+}
+
+model Completion {
+  id            Int      @id @default(autoincrement())
+  playerId      Int      @map("player_id")
+  tilePosition  Int      @map("tile_position")
+  promptText    String   @map("prompt_text")
+  answerText    String   @map("answer_text")
+  completedAt   DateTime @default(now()) @map("completed_at")
+  
+  player        Player   @relation(fields: [playerId], references: [id])
+
+  @@map("completions")
+}
+
+model GameSession {
+  id          Int      @id @default(autoincrement())
+  promptsData Json     @map("prompts_data")
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  @@map("game_sessions")
+}

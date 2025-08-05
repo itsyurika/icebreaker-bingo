@@ -1,0 +1,22 @@
+{
+  "name": "Icebreaker Bingo",
+  "short_name": "Icebreaker",
+  "description": "Summer-themed icebreaker bingo game for company social",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#87CEEB",
+  "theme_color": "#FF7F7F",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
